@@ -1,0 +1,31 @@
+# --------------------------
+# Ignored files for NSOnline
+# --------------------------
+
+# secrets & local accounts
+.env
+nso-auth*.json
+.nso-auth-*.tmp
+backend/internal/secrets/secrets_gen.go
+release.sh
+
+# tests
+app/test/
+backend/test/
+*_test.go
+**/testdata/
+coverage.out
+
+# build outputs
+build/
+dist/
+/nsonline
+/nsonline.exe
+
+# frontend
+.idea
+.dart_tool
+
+# misc
+.DS_Store
+*.log
